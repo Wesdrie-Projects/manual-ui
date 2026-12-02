@@ -3,7 +3,9 @@ import { RouterView } from 'vue-router'
 </script>
 
 <template>
-  <main>
+  <v-app>
+    <v-main>
     <RouterView />
-  </main>
+    </v-main>
+  </v-app>
 </template>
